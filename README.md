@@ -1,106 +1,128 @@
 # Hi there 👋 I'm Mohammed Arshath
 
-### 💻 Aspiring Software Engineer | Frontend Developer | B.Tech CSBS Student
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Frontend+Developer;React+Developer;Always+Learning+New+Technologies;Open+to+Internships+%26+Entry-Level+Opportunities" />
+### 💻 Aspiring Software Engineer | Exploring DevOps, Cloud & Automation
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;Exploring+DevOps+%26+Cloud;Linux+%26+Docker+Enthusiast;Learning+to+Build+and+Automate" />
 </div>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.Tech Computer Science and Business Systems Student
-- 💻 Passionate about building responsive and interactive web applications
-- 🌱 Currently learning **React and Tailwind CSS**
-- 🎯 Goal: Become a **Full Stack (MERN) Developer**
-- 🔍 Looking for **Internships** and **Entry-Level Software Engineer** opportunities
+- 🎓 B.Tech Computer Science and Business Systems Student.
+- 💻 Interested in software engineering, infrastructure, and automation.
+- 🐧 Currently developing practical skills in Linux and Bash scripting.
+- 🐳 Learning Docker and containerization through hands-on projects.
+- 🔧 Exploring DevOps practices, CI/CD, and cloud technologies.
+- 🌱 Previously explored frontend development and built web applications using React.
+- 🎯 Focused on building a career in Software Engineering, with a growing interest in DevOps and Cloud Engineering.
+- 🔍 Open to internships and entry-level opportunities.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
+### DevOps & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,tailwindcss,js,react" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker" />
 </p>
 
-<!-- ### Backend (Learning)
+### Version Control & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p> -->
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
----
+### Development Foundation
 
-# 🚀 Featured Projects
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-### 🎮 AI Tools Directory 
+### Exploring Next
 
-**[LIVE](https://ai-tools-directory-alpha-ten.vercel.app/) | [REPO](https://github.com/MDarshath007/AI-Tools-Directory)**
-
-An AI tools directory web application built using React and Tailwind CSS.
-
-**Features**
-- 🔍 Search AI Tools
-- 🏷️ Filter by category
-- 📱 Responsive UI
-- 📄 Tool details page
-- 🔖 Bookmarking tools
+- CI/CD – GitHub Actions
+- Cloud Computing – AWS
+- Configuration Management & Automation
 
 ---
 
-### 👨‍💻 GitHub Finder
+## 🚀 Featured Projects
 
-**[LIVE](https://git-hub-finder-seven-eta.vercel.app/) | [REPO](https://github.com/MDarshath007/GitHub-Finder)**
+### 🐳 Containerized Portfolio Website
 
-Search GitHub users and view their profile information.
+**[LIVE](https://mdarshath007.github.io/Portfolio/) | [REPOSITORY](https://github.com/MDarshath007/Portfolio)**
 
-**Features**
-- Search GitHub users
-- View profile details
-- Display repositories
-- Responsive React UI
+Containerized a personal portfolio website using Docker and Nginx.
 
----
+**Technologies:** Docker, Nginx, Linux
 
-### 🔐 Form Validation & Google Authentication
-
-**[LIVE](https://form-validation-gules-theta.vercel.app/) | [REPO](https://github.com/MDarshath007/form-validation)**
-
-A React signup form with form validation and Google Sign-In.
-
-**Features**
-- ✅ Form validation
-- 📧 Email validation
-- 🔒 Password validation
-- 🔁 Confirm password matching
-- 🔐 Google Sign-In
-- 📱 Responsive design
+**Highlights**
+- Created a Dockerfile to containerize the website.
+- Built a custom Docker image.
+- Deployed the application using an Nginx container.
+- Configured port mapping and container lifecycle management.
 
 ---
 
-# 🌐 Connect With Me
+### 🐧 Linux Server Health Monitoring System
+
+**[REPOSITORY](YOUR_LINUX_MONITORING_REPOSITORY_URL)**
+
+A Bash-based monitoring script that checks essential Linux system resources and reports system health.
+
+**Technologies:** Linux, Bash Shell Scripting
+
+**Highlights**
+- Monitors CPU utilization.
+- Tracks memory usage.
+- Checks disk utilization.
+- Generates timestamped monitoring reports.
+- Displays overall system health status.
+
+---
+
+## 🌱 My Development Journey
+
+Started by exploring frontend development and building responsive web applications using HTML, CSS, JavaScript, and React.
+
+Some of my earlier projects include:
+
+- [AI Tools Directory](https://github.com/MDarshath007/AI-Tools-Directory)
+- [GitHub Finder](https://github.com/MDarshath007/GitHub-Finder)
+- [Form Validation & Google Authentication](https://github.com/MDarshath007/form-validation)
+
+That experience gave me a foundation in application development and motivated me to explore what happens beyond the application itself — infrastructure, deployment, automation, and reliability.
+
+Today, my learning focus is on DevOps and Cloud technologies.
+
+---
+
+## 📚 Currently Learning
+
+- Linux Administration
+- Docker & Containerization
+- Bash Scripting
+- Git & GitHub
+- CI/CD Fundamentals
+- Cloud Computing
+
+---
+
+## 🌐 Connect With Me
 
 <p align="left">
-
-<a href="https://www.linkedin.com/in/mohammed-arshath-a-737276309/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mohammedarshath1712@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://mdarshath007.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
+  <a href="https://www.linkedin.com/in/mohammed-arshath-a-737276309/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:mohammedarshath1712@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://mdarshath007.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -109,6 +131,6 @@ A React signup form with form validation and Google Sign-In.
 
 ### ⭐ Thanks for visiting my profile!
 
-*"Code. Learn. Build. Repeat."*
+*"Learn. Build. Automate. Improve."*
 
 </div>
