@@ -69,7 +69,7 @@ Containerized a personal portfolio website using Docker and Nginx.
 
 ### 🐧 Linux Server Health Monitoring System
 
-**[REPOSITORY](YOUR_LINUX_MONITORING_REPOSITORY_URL)**
+**[REPOSITORY](https://github.com/MDarshath007/Linux-Server-Health-Monitoring-System/tree/main)**
 
 A Bash-based monitoring script that checks essential Linux system resources and reports system health.
 
