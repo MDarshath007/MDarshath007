@@ -90,9 +90,9 @@ Started by exploring frontend development and building responsive web applicatio
 
 Some of my earlier projects include:
 
-- **[LIVE](https://ai-tools-directory-alpha-ten.vercel.app/)** | [AI Tools Directory](https://github.com/MDarshath007/AI-Tools-Directory) 
-- **[LIVE](https://git-hub-finder-seven-eta.vercel.app/)** | [GitHub Finder](https://github.com/MDarshath007/GitHub-Finder)
-- **[LIVE](https://form-validation-arshath035.vercel.app/)** | [Form Validation & Google Authentication](https://github.com/MDarshath007/form-validation)
+- **[LIVE](https://ai-tools-directory-alpha-ten.vercel.app/) |** [AI Tools Directory](https://github.com/MDarshath007/AI-Tools-Directory) 
+- **[LIVE](https://git-hub-finder-seven-eta.vercel.app/) |** [GitHub Finder](https://github.com/MDarshath007/GitHub-Finder)
+- **[LIVE](https://form-validation-arshath035.vercel.app/) |** [Form Validation & Google Authentication](https://github.com/MDarshath007/form-validation)
 
 That experience gave me a foundation in application development and motivated me to explore what happens beyond the application itself — infrastructure, deployment, automation, and reliability.
 
