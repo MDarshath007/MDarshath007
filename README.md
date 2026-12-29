@@ -24,13 +24,13 @@
 ### DevOps & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker" />
+  <img src="https://skillicons.dev/icons?i=linux,docker" />
 </p>
 
 ### Version Control & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 </p>
 
 ### Development Foundation
