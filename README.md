@@ -11,10 +11,8 @@
 ## 🚀 About Me
 
 - 🎓 B.Tech Computer Science and Business Systems Student.
-- 💻 Interested in software engineering, infrastructure, and automation.
 - 🐧 Currently developing practical skills in Linux and Bash scripting.
 - 🐳 Learning Docker and containerization through hands-on projects.
-- 🔧 Exploring DevOps practices, CI/CD, and cloud technologies.
 - 🌱 Previously explored frontend development and built web applications using React.
 - 🎯 Focused on building a career in Software Engineering, with a growing interest in DevOps and Cloud Engineering.
 - 🔍 Open to internships and entry-level opportunities.
