@@ -11,7 +11,7 @@
 ## 🚀 About Me
 
 - 🎓 B.Tech Computer Science and Business Systems Student.
-- 🐧 Currently developing practical skills in Linux and Bash scripting.
+- 🐧 Currently developing practical skills in Linux.
 - 🐳 Learning Docker and containerization through hands-on projects.
 - 🌱 Previously explored frontend development and built web applications using React.
 - 🎯 Focused on building a career in Software Engineering, with a growing interest in DevOps and Cloud Engineering.
@@ -49,36 +49,22 @@
 
 ## 🚀 Featured Projects
 
-### 🐳 Containerized Portfolio Website
+### 🐳 Dockerized React Application
 
-**[LIVE](https://mdarshath007.github.io/Portfolio/) | [REPOSITORY](https://github.com/MDarshath007/Portfolio)**
+**[REPOSITORY](https://github.com/MDarshath007/AI-Tools-Directory) | [DOCKERHUB](https://hub.docker.com/repository/docker/arshath082/ai-tools-directory/general) | [LIVE](https://ai-tools-directory-alpha-ten.vercel.app/)**
 
-Containerized a personal portfolio website using Docker and Nginx.
+Containerized a React application using Docker with a multi-stage build process and Nginx to serve the production-ready frontend.
 
-**Technologies:** Docker, Nginx, Linux
-
-**Highlights**
-- Created a Dockerfile to containerize the website.
-- Built a custom Docker image.
-- Deployed the application using an Nginx container.
-- Configured port mapping and container lifecycle management.
-
----
-
-### 🐧 Linux Server Health Monitoring System
-
-**[REPOSITORY](https://github.com/MDarshath007/Linux-Server-Health-Monitoring-System/tree/main)**
-
-A Bash-based monitoring script that checks essential Linux system resources and reports system health.
-
-**Technologies:** Linux, Bash Shell Scripting
+**Technologies:** Docker, Node.js, Nginx
 
 **Highlights**
-- Monitors CPU utilization.
-- Tracks memory usage.
-- Checks disk utilization.
-- Generates timestamped monitoring reports.
-- Displays overall system health status.
+
+- Created a multi-stage Dockerfile to build and package the React application.
+- Used Node.js to install dependencies and generate the production build.
+- Configured Nginx to serve the optimized static files.
+- Applied Docker layer caching by copying dependency files before application source code.
+- Used .dockerignore to exclude unnecessary files from the Docker build context.
+- Built and managed a custom Docker image and container.
 
 ---
 
