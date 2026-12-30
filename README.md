@@ -11,8 +11,7 @@
 ## 🚀 About Me
 
 - 🎓 B.Tech Computer Science and Business Systems Student.
-- 🐧 Currently developing practical skills in Linux.
-- 🐳 Learning Docker and containerization through hands-on projects.
+- ♾️ Currently developing practical skills in Docker, Linux, Git and GitHub.
 - 🌱 Previously explored frontend development and built web applications using React.
 - 🎯 Focused on building a career in Software Engineering, with a growing interest in DevOps and Cloud Engineering.
 - 🔍 Open to internships and entry-level opportunities.
@@ -24,7 +23,7 @@
 ### DevOps & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ubuntu,linux,docker" />
+  <img src="https://skillicons.dev/icons?i=ubuntu,linux,docker,wsl2" />
 </p>
 
 ### Version Control & Tools
@@ -88,10 +87,7 @@ Today, my learning focus is on DevOps and Cloud technologies.
 
 - Linux Administration
 - Docker & Containerization
-- Bash Scripting
 - Git & GitHub
-- CI/CD Fundamentals
-- Cloud Computing
 
 ---
 
