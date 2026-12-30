@@ -23,7 +23,7 @@
 ### DevOps & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ubuntu,linux,docker,wsl2" />
+  <img src="https://skillicons.dev/icons?i=ubuntu,linux,docker" />
 </p>
 
 ### Version Control & Tools
