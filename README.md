@@ -50,6 +50,25 @@
 
 ### 🐳 Dockerized React Application
 
+### 🚀 AI Tools Directory – CI/CD Pipeline
+
+**[REPOSITORY](https://github.com/MDarshath007/AI-Tools-Directory) | [DOCKERHUB](https://hub.docker.com/repository/docker/arshath082/ai-tools-directory/general) | [LIVE](https://ai-tools-directory-alpha-ten.vercel.app/)**
+
+Implemented an automated CI/CD pipeline for a React application using GitHub Actions, Docker, and Docker Hub. Automated code validation, production builds, Docker image creation, and image publishing.
+
+**Technologies:** Git, GitHub Actions, Docker, Docker Hub, Node.js, Nginx
+
+**Highlights**
+
+- Created a GitHub Actions workflow triggered by pushes to the `main` branch.
+- Automated dependency installation using `npm ci`.
+- Integrated ESLint for automated code quality checks.
+- Automated production builds using `npm run build`.
+- Built Docker images using a multi-stage Dockerfile.
+- Configured Docker Hub authentication using GitHub Secrets.
+- Automated Docker image publishing to Docker Hub.
+- Used custom Docker image tags for version identification.
+
 **[REPOSITORY](https://github.com/MDarshath007/AI-Tools-Directory) | [DOCKERHUB](https://hub.docker.com/repository/docker/arshath082/ai-tools-directory/general) | [LIVE](https://ai-tools-directory-alpha-ten.vercel.app/)**
 
 Containerized a React application using Docker with a multi-stage build process and Nginx to serve the production-ready frontend.
