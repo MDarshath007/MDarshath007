@@ -48,8 +48,6 @@
 
 ## 🚀 Featured Projects
 
-### 🐳 Dockerized React Application
-
 ### 🚀 AI Tools Directory – CI/CD Pipeline
 
 **[REPOSITORY](https://github.com/MDarshath007/AI-Tools-Directory) | [DOCKERHUB](https://hub.docker.com/repository/docker/arshath082/ai-tools-directory/general) | [LIVE](https://ai-tools-directory-alpha-ten.vercel.app/)**
@@ -68,6 +66,8 @@ Implemented an automated CI/CD pipeline for a React application using GitHub Act
 - Configured Docker Hub authentication using GitHub Secrets.
 - Automated Docker image publishing to Docker Hub.
 - Used custom Docker image tags for version identification.
+
+### 🐳 Dockerized React Application
 
 **[REPOSITORY](https://github.com/MDarshath007/AI-Tools-Directory) | [DOCKERHUB](https://hub.docker.com/repository/docker/arshath082/ai-tools-directory/general) | [LIVE](https://ai-tools-directory-alpha-ten.vercel.app/)**
 
